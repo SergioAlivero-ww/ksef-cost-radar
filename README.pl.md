@@ -4,7 +4,7 @@
 
 W każdy poniedziałek o 8:00 właściciel dostaje jednego maila: ile firma wydała w zeszłym tygodniu, jak to wygląda na tle typowego tygodnia i co odstaje, i przez co. Bez nowej aplikacji, bez logowania, bez arkuszy.
 
-![Radar Kosztów](assets/cover.jpg)
+![Radar Kosztów](cover.jpg)
 
 > Wszystkie zrzuty pokazują dane testowe. 🇬🇧 [English version](README.md)
 
@@ -26,7 +26,7 @@ W każdy poniedziałek o 5:00:
 
 Na stronie klient może oznaczyć dowolną fakturę jako „Nie wliczaj” (np. zakup prywatny). Sumy, porównania i alerty przeliczają się od razu, także dla wcześniejszych tygodni.
 
-![Demo](assets/demo.gif)
+![Demo](demo.gif)
 
 ## Najważniejsze decyzje techniczne
 

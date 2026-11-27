@@ -4,7 +4,7 @@
 
 Every Monday at 8:00 the owner gets one email: how much the business spent last week, how that compares with a typical week, and what stands out and why. No new app, no login, no spreadsheets.
 
-![KSeF Cost Radar](assets/cover.jpg)
+![KSeF Cost Radar](cover.jpg)
 
 > All screenshots use test data. 🇵🇱 [Wersja po polsku](README.pl.md)
 
@@ -28,17 +28,17 @@ Every Monday at 5:00 the workflow:
 
 On the web page the client can mark any invoice as "don't count" (for example a private purchase). Totals, comparisons and alerts recalculate instantly, also for past weeks.
 
-![Demo](assets/demo.gif)
+![Demo](demo.gif)
 
 ## Screenshots
 
 | Weekly email | Alerts with reasons |
 | --- | --- |
-| ![Email report](assets/email-report.jpg) | ![Alerts](assets/alerts.jpg) |
+| ![Email report](email-report.jpg) | ![Alerts](alerts.jpg) |
 
 | Categories and line items | Invoices with "don't count" |
 | --- | --- |
-| ![Categories](assets/categories-and-items.jpg) | ![Invoices](assets/invoices-exclude.jpg) |
+| ![Categories](categories-and-items.jpg) | ![Invoices](invoices-exclude.jpg) |
 
 ## Architecture
 
