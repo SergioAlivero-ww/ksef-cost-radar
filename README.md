@@ -69,7 +69,7 @@ Three n8n workflows:
 | --- | --- | --- |
 | Radar | 79 | KSeF, parsing, categories, weekly calculation, approval gate, sending, saving |
 | Page API | 21 | One webhook for the web page: read 8 weeks of data, exclude or restore an invoice |
-| Alerts | — | Error workflow: any failed node sends the step, error and time to the team |
+| Alerts | 4 | Error workflow: any failed node sends the step, error and time to the team |
 
 ## Engineering decisions
 
@@ -103,7 +103,7 @@ Correction invoices (a "before" row counted as negative, so the sum is the diffe
 ## How it was built
 
 - Started with a customer interview (The Mom Test), not with technology. The pain came first: one hour a day with a notebook and no warning before the month went over budget.
-- Built over about five weeks in October and November 2026, around two hours a day next to a full-time job with night shifts.
+- Customer interview and problem discovery in September 2026, then about five weeks of building in October and November, around two hours a day next to a full-time job with night shifts.
 - Every decision went through a written technical report (five versions) reviewed by my business partner.
 
 ## Want to see more?
@@ -112,7 +112,7 @@ KSeF Cost Radar is a commercial product of AmberLabs, so the workflows and code 
 
 ## About
 
-Built by **Serhii Likhachov**, technical co-founder of AmberLabs (Gdańsk), a two-person studio building process automation with AI for small businesses.
+Built by **Serhii Likhachov**, technical co-founder of AmberLabs (Gdańsk), a two-person studio helping small businesses solve real problems with modern technology, including AI.
 
 - LinkedIn: [linkedin.com/in/serhiilikhachov](https://www.linkedin.com/in/serhiilikhachov/)
 - Portfolio: [serhii-likhachov-portfolio.netlify.app](https://serhii-likhachov-portfolio.netlify.app)
