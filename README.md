@@ -12,7 +12,7 @@ Every Monday at 8:00 the owner gets one email: how much the business spent last 
 
 ## The problem
 
-A hotel manager in Gdańsk tracked costs by hand in a notebook. It took about an hour a day, and she usually found out that a month had gone over budget only after it had ended.
+The owner of a small hospitality business tracked costs by hand in a notebook. It took about an hour a day, and overspending only showed up after the month had ended.
 
 Since 2026 most purchase invoices in Poland go through KSeF, with every line item in structured XML. The data already exists. Nobody has time to read it.
 
