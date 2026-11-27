@@ -10,7 +10,7 @@ W każdy poniedziałek o 8:00 właściciel dostaje jednego maila: ile firma wyda
 
 ## Problem
 
-Menadżerka hotelu w Gdańsku liczyła koszty ręcznie w zeszycie, ok. godziny dziennie. O tym, że miesiąc się nie spiął, dowiadywała się po fakcie.
+Właściciel małej firmy z branży hotelarskiej liczył koszty ręcznie w zeszycie, ok. godziny dziennie. Przekroczenia budżetu wychodziły dopiero po zamknięciu miesiąca.
 
 Od 2026 r. większość faktur zakupowych w Polsce przechodzi przez KSeF, z każdą pozycją w XML. Dane już są. Nikt nie ma czasu ich czytać.
 
