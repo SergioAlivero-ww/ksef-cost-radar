@@ -114,5 +114,5 @@ KSeF Cost Radar is a commercial product of AmberLabs, so the workflows and code 
 
 Built by **Serhii Likhachov**, technical co-founder of AmberLabs (Gdańsk), a two-person studio building process automation with AI for small businesses.
 
-- LinkedIn: [add link]
-- Email: serhii@amberlabs.space
+- LinkedIn: [linkedin.com/in/serhiilikhachov](https://www.linkedin.com/in/serhiilikhachov/)
+- Portfolio: [serhii-likhachov-portfolio.netlify.app](https://serhii-likhachov-portfolio.netlify.app)

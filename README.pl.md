@@ -51,5 +51,5 @@ Radar Kosztów to produkt komercyjny AmberLabs, więc workflow i kod nie są pub
 
 **Serhii Likhachov**, współzałożyciel techniczny AmberLabs (Gdańsk). Budujemy automatyzacje procesów z AI dla małych firm.
 
-- LinkedIn: [dodaj link]
-- Mail: serhii@amberlabs.space
+- LinkedIn: [linkedin.com/in/serhiilikhachov](https://www.linkedin.com/in/serhiilikhachov/)
+- Portfolio: [serhii-likhachov-portfolio.netlify.app](https://serhii-likhachov-portfolio.netlify.app)
